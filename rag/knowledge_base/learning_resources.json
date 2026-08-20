@@ -1,0 +1,245 @@
+{
+  "resources": [
+    {
+      "id": "python-1",
+      "skill": "Python",
+      "title": "Python Fundamentals",
+      "type": "Course",
+      "level": "Beginner",
+      "description": "Learn Python syntax, functions, modules, classes, exceptions, file handling, and object-oriented programming.",
+      "topics": [
+        "Python basics",
+        "functions",
+        "OOP",
+        "exceptions",
+        "modules",
+        "file handling"
+      ],
+      "project": "Build a command-line student management application.",
+      "estimated_hours": 12
+    },
+    {
+      "id": "ml-1",
+      "skill": "Machine Learning",
+      "title": "Practical Machine Learning",
+      "type": "Course",
+      "level": "Intermediate",
+      "description": "Study supervised and unsupervised learning, preprocessing, feature engineering, model evaluation, and model selection.",
+      "topics": [
+        "regression",
+        "classification",
+        "clustering",
+        "feature engineering",
+        "model evaluation"
+      ],
+      "project": "Build a customer churn prediction system.",
+      "estimated_hours": 20
+    },
+    {
+      "id": "dl-1",
+      "skill": "Deep Learning",
+      "title": "Deep Learning Fundamentals",
+      "type": "Course",
+      "level": "Intermediate",
+      "description": "Learn neural networks, backpropagation, CNNs, sequence models, transfer learning, and practical model training.",
+      "topics": [
+        "neural networks",
+        "backpropagation",
+        "CNN",
+        "RNN",
+        "transfer learning"
+      ],
+      "project": "Build an image classification application.",
+      "estimated_hours": 25
+    },
+    {
+      "id": "llm-1",
+      "skill": "LLM",
+      "title": "Large Language Model Engineering",
+      "type": "Learning Path",
+      "level": "Intermediate",
+      "description": "Learn LLM concepts, prompting, inference, structured outputs, model APIs, context windows, and LLM application design.",
+      "topics": [
+        "LLM",
+        "prompting",
+        "structured output",
+        "model APIs",
+        "context windows"
+      ],
+      "project": "Build an AI document analysis assistant.",
+      "estimated_hours": 18
+    },
+    {
+      "id": "prompt-1",
+      "skill": "Prompt Engineering",
+      "title": "Prompt Engineering",
+      "type": "Course",
+      "level": "Beginner",
+      "description": "Learn prompt design, system instructions, few-shot prompting, structured outputs, reasoning control, and evaluation.",
+      "topics": [
+        "prompt design",
+        "few-shot prompting",
+        "system prompts",
+        "structured JSON",
+        "prompt evaluation"
+      ],
+      "project": "Build a resume analysis prompt pipeline.",
+      "estimated_hours": 10
+    },
+    {
+      "id": "rag-1",
+      "skill": "RAG",
+      "title": "Retrieval-Augmented Generation",
+      "type": "Learning Path",
+      "level": "Intermediate",
+      "description": "Learn document ingestion, chunking, embeddings, vector search, retrieval, reranking, context construction, and grounded generation.",
+      "topics": [
+        "document ingestion",
+        "chunking",
+        "embeddings",
+        "vector search",
+        "retrieval",
+        "context augmentation"
+      ],
+      "project": "Build a PDF question-answering system using RAG.",
+      "estimated_hours": 20
+    },
+    {
+      "id": "agentic-1",
+      "skill": "Agentic AI",
+      "title": "Agentic AI and Tool Calling",
+      "type": "Learning Path",
+      "level": "Intermediate",
+      "description": "Learn AI agents, tool calling, state management, planning, agent workflows, and multi-agent architectures.",
+      "topics": [
+        "AI agents",
+        "tool calling",
+        "planning",
+        "state",
+        "multi-agent systems",
+        "workflow graphs"
+      ],
+      "project": "Build a multi-agent career planning assistant.",
+      "estimated_hours": 24
+    },
+    {
+      "id": "vector-1",
+      "skill": "Vector Databases",
+      "title": "Vector Search and Databases",
+      "type": "Course",
+      "level": "Intermediate",
+      "description": "Learn vector representations, similarity search, indexing, metadata filtering, and practical vector database usage.",
+      "topics": [
+        "vectors",
+        "embeddings",
+        "cosine similarity",
+        "FAISS",
+        "metadata filtering"
+      ],
+      "project": "Build a semantic document search engine.",
+      "estimated_hours": 14
+    },
+    {
+      "id": "api-1",
+      "skill": "APIs",
+      "title": "AI API Development",
+      "type": "Course",
+      "level": "Intermediate",
+      "description": "Learn REST APIs, JSON, authentication, request handling, API integration, and AI service integration.",
+      "topics": [
+        "REST",
+        "JSON",
+        "authentication",
+        "API integration",
+        "error handling"
+      ],
+      "project": "Build an AI text-analysis API.",
+      "estimated_hours": 14
+    },
+    {
+      "id": "git-1",
+      "skill": "Git",
+      "title": "Git and GitHub for Developers",
+      "type": "Course",
+      "level": "Beginner",
+      "description": "Learn version control, commits, branches, merging, pull requests, conflict resolution, and GitHub workflows.",
+      "topics": [
+        "git",
+        "branches",
+        "merge",
+        "pull requests",
+        "GitHub"
+      ],
+      "project": "Publish your AI Career Growth Navigator on GitHub.",
+      "estimated_hours": 8
+    },
+    {
+      "id": "docker-1",
+      "skill": "Docker",
+      "title": "Docker for AI Applications",
+      "type": "Course",
+      "level": "Intermediate",
+      "description": "Learn Docker images, containers, Dockerfiles, environment variables, volumes, and application deployment.",
+      "topics": [
+        "Docker",
+        "containers",
+        "Dockerfile",
+        "images",
+        "deployment"
+      ],
+      "project": "Containerize the AI Career Growth Navigator.",
+      "estimated_hours": 12
+    },
+    {
+      "id": "cloud-1",
+      "skill": "Cloud",
+      "title": "Cloud Deployment for AI Applications",
+      "type": "Learning Path",
+      "level": "Intermediate",
+      "description": "Learn cloud fundamentals, compute, storage, environment configuration, deployment, and monitoring for AI applications.",
+      "topics": [
+        "cloud computing",
+        "deployment",
+        "storage",
+        "compute",
+        "monitoring"
+      ],
+      "project": "Deploy an AI application to a cloud platform.",
+      "estimated_hours": 18
+    },
+    {
+      "id": "sql-1",
+      "skill": "SQL",
+      "title": "SQL for AI and Data Applications",
+      "type": "Course",
+      "level": "Beginner",
+      "description": "Learn SQL queries, joins, aggregation, subqueries, window functions, and database design fundamentals.",
+      "topics": [
+        "SELECT",
+        "joins",
+        "aggregation",
+        "subqueries",
+        "window functions"
+      ],
+      "project": "Build a business analytics database and dashboard.",
+      "estimated_hours": 15
+    },
+    {
+      "id": "testing-1",
+      "skill": "Testing",
+      "title": "Testing AI Applications",
+      "type": "Learning Path",
+      "level": "Intermediate",
+      "description": "Learn unit testing, integration testing, prompt evaluation, API testing, regression tests, and validation of AI outputs.",
+      "topics": [
+        "pytest",
+        "unit testing",
+        "integration testing",
+        "prompt evaluation",
+        "AI validation"
+      ],
+      "project": "Create an automated test suite for an LLM application.",
+      "estimated_hours": 12
+    }
+  ]
+}

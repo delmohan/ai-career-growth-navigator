@@ -1,0 +1,82 @@
+{
+  "AI Engineer": {
+    "skills": {
+      "Python": 90,
+      "Machine Learning": 85,
+      "Deep Learning": 80,
+      "SQL": 75,
+      "Git": 70,
+      "LLM": 80,
+      "Prompt Engineering": 70,
+      "RAG": 80,
+      "Agentic AI": 80,
+      "Vector Databases": 70,
+      "Docker": 60,
+      "Cloud": 60,
+      "APIs": 75
+    }
+  },
+  "Machine Learning Engineer": {
+    "skills": {
+      "Python": 90,
+      "Machine Learning": 95,
+      "Deep Learning": 80,
+      "SQL": 75,
+      "Git": 70,
+      "APIs": 65,
+      "Docker": 60,
+      "Cloud": 60
+    }
+  },
+  "Data Scientist": {
+    "skills": {
+      "Python": 90,
+      "Machine Learning": 90,
+      "Statistics": 85,
+      "SQL": 80,
+      "Pandas": 85,
+      "NumPy": 85,
+      "Data Visualization": 75,
+      "Deep Learning": 65
+    }
+  },
+  "Data Analyst": {
+    "skills": {
+      "Python": 70,
+      "SQL": 90,
+      "Excel": 85,
+      "Power BI": 85,
+      "Data Visualization": 85,
+      "Statistics": 75
+    }
+  },
+  "Generative AI Engineer": {
+    "skills": {
+      "Python": 85,
+      "LLM": 95,
+      "Prompt Engineering": 85,
+      "RAG": 90,
+      "Agentic AI": 90,
+      "Vector Databases": 85,
+      "APIs": 80,
+      "Docker": 65,
+      "Cloud": 65
+    }
+  },
+  "LLM Engineer": {
+    "skills": {
+      "Python": 85,
+      "LLM": 95,
+      "Prompt Engineering": 85,
+      "RAG": 90,
+      "Agentic AI": 90,
+      "Vector Databases": 85,
+      "APIs": 80,
+      "LangChain": 80,
+      "LangGraph": 80,
+      "Docker": 65,
+      "Cloud": 65,
+      "Git": 70
+    }
+  }
+}
